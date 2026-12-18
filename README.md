@@ -2,7 +2,7 @@
 
 ## 🚀 Dev em formação
 
-Prazer, me chamo Leonardo Kobayashi, tenho 18 anos.
+Prazer, me chamo Leonardo Kobayashi, tenho 19 anos.
 Sou formado pela Etec Prof. Carmine Biagio Tundisi no curso técnico em Análise e Desenvolvimento de Sistemas integrado ao Ensino Médio.
 Atualmente, curso Engenharia da Computação na USF de Bragança Paulista.
 
